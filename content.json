@@ -1,8 +1,8 @@
 {
- "v": 2,
+ "v": 3,
  "notice": "Welcome to the new Sahyog app. New tests, notes and papers will appear here on their own.",
  "apk": {
-  "code": 6,
+  "code": 7,
   "f": "sahyog-career-academy.apk"
  },
  "sets": [],
@@ -14,5 +14,12 @@
    "c": "Academy",
    "t": "Our Student"
   }
- ]
+ ],
+ "push": [],
+ "ns": [],
+ "cfg": {},
+ "bs": {},
+ "bn": {},
+ "su": {},
+ "gal": {}
 }
