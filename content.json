@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "notice": "Welcome to the new Sahyog app. New tests, notes and papers will appear here on their own.",
  "apk": {
   "code": 6,
@@ -8,5 +8,11 @@
  "sets": [],
  "notes": [],
  "pdfs": [],
- "photos": []
+ "photos": [
+  {
+   "f": "img/1798486579276.jpg",
+   "c": "Academy",
+   "t": "Our Student"
+  }
+ ]
 }
