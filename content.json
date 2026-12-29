@@ -1,6 +1,6 @@
 {
- "v": 3,
- "notice": "Welcome to the new Sahyog app. New tests, notes and papers will appear here on their own.",
+ "v": 4,
+ "notice": "Tomorrow class at 8 pm",
  "apk": {
   "code": 7,
   "f": "sahyog-career-academy.apk"
@@ -15,7 +15,15 @@
    "t": "Our Student"
   }
  ],
- "push": [],
+ "push": [
+  {
+   "id": "pmy8mxgei",
+   "t": "Notice from Sahyog Academy",
+   "b": "Tomorrow class at 8 pm",
+   "r": "updates",
+   "d": 1798544451402
+  }
+ ],
  "ns": [],
  "cfg": {},
  "bs": {},
