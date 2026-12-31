@@ -1,5 +1,5 @@
 {
- "v": 14,
+ "v": 15,
  "notice": "",
  "apk": {
   "code": 13,
@@ -31,7 +31,8 @@
   "aim": "Sahyog Career Academy aims to prepare the youth of Raigarh for UPSC, CGPSC and CG Vyapam in their own city. It works to give every deserving student a fair chance, with free guidance for those who cannot afford fees. Through regular classes, test series, mock interviews and sessions with experienced officers, it builds knowledge as well as confidence. The academy also instils hard work, discipline and strong values, so that success comes with a sense of responsibility. Its larger goal is to give Chhattisgarh and the nation capable, honest and committed officers who serve society with dedication.",
   "wa": "7000121612",
   "srv": "https://sahyog.theeducationpedia.workers.dev",
-  "ai": "0"
+  "ai": "0",
+  "otp": "1"
  },
  "bs": {
   "cl": [
