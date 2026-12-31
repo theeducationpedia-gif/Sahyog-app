@@ -1,5 +1,5 @@
 {
- "v": 16,
+ "v": 17,
  "notice": "",
  "apk": {
   "code": 15,
@@ -32,7 +32,7 @@
   "wa": "7000121612",
   "srv": "https://sahyog.theeducationpedia.workers.dev",
   "ai": "0",
-  "otp": "1"
+  "acc": "1"
  },
  "bs": {
   "cl": [
