@@ -1,5 +1,5 @@
 {
- "v": 17,
+ "v": 18,
  "notice": "",
  "apk": {
   "code": 15,
@@ -226,5 +226,129 @@
    "109": "Our Achievers"
   }
  },
- "feed": []
+ "feed": [],
+ "bks": [
+  {
+   "id": "bmyd9wxkb",
+   "t": "CHATTISGARH 100",
+   "a": "SAHYOG CAREER ACADEMY",
+   "s": "Chattisgarh",
+   "x": "cgpsc",
+   "l": "",
+   "f": [
+    "img/bmyd9wxkb0.jpg"
+   ],
+   "p": "pdf/b1798824926881.pdf"
+  },
+  {
+   "id": "bk0",
+   "t": "Chhattisgarh Vistrit Adhyayan",
+   "a": "Abrar Hussain Sir and C. S. Baghel, Arihant",
+   "s": "Chhattisgarh",
+   "x": "cgpsc",
+   "l": "https://www.amazon.in/dp/9325296802",
+   "f": [],
+   "p": ""
+  },
+  {
+   "id": "bk1",
+   "t": "3333 Adhyayvar Vastunishth Chhattisgarh",
+   "a": "Abrar Hussain Sir and C. S. Baghel, Arihant",
+   "s": "Chhattisgarh",
+   "x": "cgpsc",
+   "l": "",
+   "f": [],
+   "p": ""
+  },
+  {
+   "id": "bk2",
+   "t": "NCERT textbooks, Class 6 to 12",
+   "a": "NCERT, free official PDFs",
+   "s": "Foundation",
+   "x": "",
+   "l": "https://ncert.nic.in/textbook.php",
+   "f": [],
+   "p": ""
+  },
+  {
+   "id": "bk3",
+   "t": "Indian Polity",
+   "a": "M. Laxmikanth",
+   "s": "Polity",
+   "x": "",
+   "l": "",
+   "f": [],
+   "p": ""
+  },
+  {
+   "id": "bk4",
+   "t": "A Brief History of Modern India",
+   "a": "Rajiv Ahir, Spectrum",
+   "s": "History",
+   "x": "",
+   "l": "",
+   "f": [],
+   "p": ""
+  },
+  {
+   "id": "bk5",
+   "t": "India's Ancient Past",
+   "a": "R. S. Sharma",
+   "s": "History",
+   "x": "upsc",
+   "l": "",
+   "f": [],
+   "p": ""
+  },
+  {
+   "id": "bk6",
+   "t": "Certificate Physical and Human Geography",
+   "a": "Goh Cheng Leong",
+   "s": "Geography",
+   "x": "",
+   "l": "",
+   "f": [],
+   "p": ""
+  },
+  {
+   "id": "bk7",
+   "t": "Indian Economy",
+   "a": "Ramesh Singh",
+   "s": "Economy",
+   "x": "",
+   "l": "",
+   "f": [],
+   "p": ""
+  },
+  {
+   "id": "bk8",
+   "t": "Indian Art and Culture",
+   "a": "Nitin Singhania",
+   "s": "Art and Culture",
+   "x": "",
+   "l": "",
+   "f": [],
+   "p": ""
+  },
+  {
+   "id": "bk9",
+   "t": "Quantitative Aptitude for Competitive Examinations",
+   "a": "R. S. Aggarwal",
+   "s": "Maths",
+   "x": "vyapam",
+   "l": "",
+   "f": [],
+   "p": ""
+  },
+  {
+   "id": "bk10",
+   "t": "A Modern Approach to Verbal and Non-Verbal Reasoning",
+   "a": "R. S. Aggarwal",
+   "s": "Reasoning",
+   "x": "vyapam",
+   "l": "",
+   "f": [],
+   "p": ""
+  }
+ ]
 }
