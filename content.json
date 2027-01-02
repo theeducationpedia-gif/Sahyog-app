@@ -1,5 +1,5 @@
 {
- "v": 29,
+ "v": 30,
  "notice": "",
  "apk": {
   "code": 15,
@@ -287,16 +287,6 @@
     "img/bmyef1zuh0.jpg"
    ],
    "p": "pdf/b1798894032519.pdf"
-  },
-  {
-   "id": "bk7",
-   "t": "Indian Economy",
-   "a": "Ramesh Singh",
-   "s": "Economy",
-   "x": "",
-   "l": "",
-   "f": [],
-   "p": ""
   }
  ]
 }
