@@ -1,5 +1,5 @@
 {
- "v": 20,
+ "v": 21,
  "notice": "",
  "apk": {
   "code": 15,
@@ -254,13 +254,15 @@
   },
   {
    "id": "bk1",
-   "t": "3333 Adhyayvar Vastunishth Chhattisgarh",
-   "a": "Abrar Hussain Sir and C. S. Baghel, Arihant",
-   "s": "Chhattisgarh",
+   "t": "CONSITUTION SHATAK",
+   "a": "SHAYOG CAREER ACADEMY",
+   "s": "CONSITUTION",
    "x": "cgpsc",
    "l": "",
-   "f": [],
-   "p": ""
+   "f": [
+    "img/bmye6mp7y0.jpg"
+   ],
+   "p": "pdf/b1798879876834.pdf"
   },
   {
    "id": "bk2",
