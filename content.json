@@ -1,5 +1,5 @@
 {
- "v": 28,
+ "v": 29,
  "notice": "",
  "apk": {
   "code": 15,
@@ -293,16 +293,6 @@
    "t": "Indian Economy",
    "a": "Ramesh Singh",
    "s": "Economy",
-   "x": "",
-   "l": "",
-   "f": [],
-   "p": ""
-  },
-  {
-   "id": "bk8",
-   "t": "Indian Art and Culture",
-   "a": "Nitin Singhania",
-   "s": "Art and Culture",
    "x": "",
    "l": "",
    "f": [],
