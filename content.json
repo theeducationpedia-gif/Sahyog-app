@@ -1,5 +1,5 @@
 {
- "v": 22,
+ "v": 23,
  "notice": "",
  "apk": {
   "code": 15,
@@ -275,16 +275,6 @@
     "img/bmyebs8090.jpg"
    ],
    "p": "pdf/b1798888532454.pdf"
-  },
-  {
-   "id": "bk3",
-   "t": "Indian Polity",
-   "a": "M. Laxmikanth",
-   "s": "Polity",
-   "x": "",
-   "l": "",
-   "f": [],
-   "p": ""
   },
   {
    "id": "bk4",
