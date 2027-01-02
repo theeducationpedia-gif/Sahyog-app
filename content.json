@@ -1,5 +1,5 @@
 {
- "v": 19,
+ "v": 20,
  "notice": "",
  "apk": {
   "code": 15,
@@ -242,13 +242,15 @@
   },
   {
    "id": "bk0",
-   "t": "Chhattisgarh Vistrit Adhyayan",
-   "a": "Abrar Hussain Sir and C. S. Baghel, Arihant",
-   "s": "Chhattisgarh",
+   "t": "BHUGOL SHATAK",
+   "a": "SAHYOG CAREER ACADEMY",
+   "s": "BHUGOL",
    "x": "cgpsc",
-   "l": "https://www.amazon.in/dp/9325296802",
-   "f": [],
-   "p": ""
+   "l": "",
+   "f": [
+    "img/bmye6kdaq0.jpg"
+   ],
+   "p": "pdf/b1798879768568.pdf"
   },
   {
    "id": "bk1",
