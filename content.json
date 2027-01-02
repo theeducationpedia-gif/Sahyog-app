@@ -1,5 +1,5 @@
 {
- "v": 23,
+ "v": 24,
  "notice": "",
  "apk": {
   "code": 15,
@@ -331,16 +331,6 @@
    "t": "Quantitative Aptitude for Competitive Examinations",
    "a": "R. S. Aggarwal",
    "s": "Maths",
-   "x": "vyapam",
-   "l": "",
-   "f": [],
-   "p": ""
-  },
-  {
-   "id": "bk10",
-   "t": "A Modern Approach to Verbal and Non-Verbal Reasoning",
-   "a": "R. S. Aggarwal",
-   "s": "Reasoning",
    "x": "vyapam",
    "l": "",
    "f": [],
