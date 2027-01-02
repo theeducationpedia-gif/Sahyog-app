@@ -1,5 +1,5 @@
 {
- "v": 21,
+ "v": 22,
  "notice": "",
  "apk": {
   "code": 15,
@@ -266,13 +266,15 @@
   },
   {
    "id": "bk2",
-   "t": "NCERT textbooks, Class 6 to 12",
-   "a": "NCERT, free official PDFs",
-   "s": "Foundation",
-   "x": "",
-   "l": "https://ncert.nic.in/textbook.php",
-   "f": [],
-   "p": ""
+   "t": "BHARAT KA ITIHAS SHATAK",
+   "a": "SAHYOG CAREER ACADEMY",
+   "s": "INDIAN HISTORY",
+   "x": "cgpsc",
+   "l": "",
+   "f": [
+    "img/bmyebs8090.jpg"
+   ],
+   "p": "pdf/b1798888532454.pdf"
   },
   {
    "id": "bk3",
