@@ -1,5 +1,5 @@
 {
- "v": 25,
+ "v": 26,
  "notice": "",
  "apk": {
   "code": 15,
@@ -278,13 +278,15 @@
   },
   {
    "id": "bk4",
-   "t": "A Brief History of Modern India",
-   "a": "Rajiv Ahir, Spectrum",
-   "s": "History",
-   "x": "",
+   "t": "VIGYAN OR TAKNIK SHATAK",
+   "a": "SAHYOG CAREER ACADEMY",
+   "s": "VIGYAN OR TAKNIK",
+   "x": "cgpsc",
    "l": "",
-   "f": [],
-   "p": ""
+   "f": [
+    "img/bmyef1zuh0.jpg"
+   ],
+   "p": "pdf/b1798894032519.pdf"
   },
   {
    "id": "bk5",
